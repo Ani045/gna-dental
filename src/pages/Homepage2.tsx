@@ -120,7 +120,10 @@ const Homepage2 = () => {
             />
 
             {/* Hero Section - Clean White Design */}
-            <section ref={targetRef} className="relative min-h-[500px] sm:min-h-[600px] lg:min-h-[700px] flex items-center justify-center overflow-hidden py-12 sm:py-16 lg:py-20 bg-white">
+            <section
+                ref={targetRef}
+                className="relative min-h-[450px] sm:min-h-[550px] lg:min-h-[650px] flex items-center justify-center overflow-hidden pt-8 sm:pt-12 lg:pt-16 pb-0 bg-white"
+            >
 
                 <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
@@ -214,7 +217,7 @@ const Homepage2 = () => {
                                         X . X . X  (Row 3: 15,17,19)
                                         X . X . X  (Row 4: 20,22,24)
 
-                                        0, 1, 1, 1, 0,
+                                        0, 1, 1, 1, 0,  //teeth
                                         1, 1, 1, 1, 1,
                                         1, 1, 1, 1, 1,
                                         1, 0, 1, 0, 1,
@@ -226,8 +229,9 @@ const Homepage2 = () => {
                                         0, 1, 1, 1, 0,
                                         1, 1, 1, 1, 1,
                                         1, 1, 1, 1, 1,
-                                        1, 0, 1, 0, 1,
-                                        1, 0, 1, 0, 1
+                                        1, 1, 1, 1, 1,
+                                        0, 1, 1, 1, 0
+
                                     ].map((isActive, idx) => {
                                         if (!isActive) return <div key={idx}></div>;
 
@@ -305,7 +309,7 @@ const Homepage2 = () => {
 
 
             {/* Running Stats Marquee */}
-            <div className="bg-gnathos-primary py-2 sm:py-3 overflow-hidden relative">
+            <div className="bg-gnathos-primary py-1 sm:py-2 overflow-hidden relative">
                 <div className="absolute inset-0 bg-[url('/pattern.png')] opacity-10"></div>
                 <div className="flex whitespace-nowrap relative">
                     <motion.div
@@ -347,7 +351,7 @@ const Homepage2 = () => {
 
 
             {/* Technology - Advanced Dental Solutions (Grey Theme) */}
-            <section className="py-16 sm:py-20 md:py-24 bg-gray-50 relative overflow-hidden">
+            <section className="py-16 sm:py-20 md:py-12 bg-gray-50 relative overflow-hidden">
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                         {/* Left Side: Content */}
@@ -430,7 +434,7 @@ const Homepage2 = () => {
             </section>
 
             {/* Awards & Recognition Section - Clean White Design */}
-            <section className="py-12 sm:py-16 md:py-20 bg-white relative overflow-hidden">
+            <section className="py-12 sm:py-12 md:py-16 bg-white relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     {/* Main Award Banner */}
@@ -553,7 +557,7 @@ const Homepage2 = () => {
                 </div>
             </section >
             {/* Services Showcase - Flip Card Design (Grey Theme) */}
-            < section className="py-10 sm:py-12 md:py-16 bg-gray-50 relative overflow-hidden" >
+            < section className="py-10 sm:py-12 md:py-12 bg-gray-50 relative overflow-hidden" >
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
                     <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 relative z-10">
                         <Badge className="bg-gnathos-primary/20 text-gnathos-primary hover:bg-gnathos-primary/30 mb-4 border border-gnathos-primary/30 text-gray-900">Our Expertise</Badge>
@@ -612,7 +616,7 @@ const Homepage2 = () => {
             </section >
 
             {/* Complete Dental Care Solutions - Clean White */}
-            <section className="py-16 sm:py-20 md:py-24 bg-white relative overflow-hidden">
+            <section className="py-12 sm:py-16 md:py-20 bg-white relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="text-center mb-12 sm:mb-16">
@@ -968,8 +972,7 @@ const Homepage2 = () => {
             </section >
 
             {/* Our Work Section */}
-            {/* Our Work - Clean White Design */}
-            <section className="py-16 sm:py-20 md:py-24 bg-white relative overflow-hidden">
+            <section className="py-5 sm:py-16 md:py-15 bg-white relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="text-center mb-12 sm:mb-16">
@@ -1301,7 +1304,7 @@ const Homepage2 = () => {
 
 
             {/* Grand Finale: Integrated CTA & Locations Section */}
-            <section className="py-20 sm:py-24 md:py-32 relative overflow-hidden bg-[#001817]">
+            <section className="py-12 sm:py-16 md:py-20 relative overflow-hidden bg-[#001817]">
                 {/* Unified Premium Background */}
                 <div className="absolute inset-0">
                     <img
