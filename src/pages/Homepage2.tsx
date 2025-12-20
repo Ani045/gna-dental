@@ -407,7 +407,7 @@ const Homepage2 = () => {
                             className="relative h-full min-h-[500px] lg:min-h-[700px] rounded-3xl overflow-hidden shadow-2xl group"
                         >
                             <img
-                                src="public/GNA Dental/homepage2/oral_surgery.jpg"
+                                src="/GNA Dental/homepage2/oral_surgery.jpg"
                                 alt="Advanced Dental Technology"
                                 className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
                             />
