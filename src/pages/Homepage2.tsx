@@ -119,12 +119,8 @@ const Homepage2 = () => {
                 schema={schemaData}
             />
 
-            {/* Hero Section - Premium Light Design */}
-            <section ref={targetRef} className="relative min-h-[500px] sm:min-h-[600px] lg:min-h-[700px] flex items-center justify-center overflow-hidden py-12 sm:py-16 lg:py-20 bg-gradient-to-tr from-[#f8fafc] via-[#e6fffe]/40 to-white">
-                {/* Premium Background Elements */}
-                <div className="absolute top-0 left-0 w-full h-full opacity-40 pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at 20% 30%, rgba(0,187,176,0.05) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(20,184,166,0.05) 0%, transparent 50%)' }}></div>
-                <div className="absolute -top-20 -right-20 w-96 h-96 bg-gnathos-primary/5 rounded-full blur-[100px] animate-pulse"></div>
-                <div className="absolute -bottom-20 -left-20 w-80 h-80 bg-teal-500/5 rounded-full blur-[80px] animate-pulse" style={{ animationDelay: '2s' }}></div>
+            {/* Hero Section - Clean White Design */}
+            <section ref={targetRef} className="relative min-h-[500px] sm:min-h-[600px] lg:min-h-[700px] flex items-center justify-center overflow-hidden py-12 sm:py-16 lg:py-20 bg-white">
 
                 <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
@@ -200,74 +196,113 @@ const Homepage2 = () => {
                             </motion.div>
                         </motion.div>
 
-                        {/* Right Side - Image Collage */}
+                        {/* Right Side - Tooth Shape Collage */}
                         <motion.div
                             initial={{ opacity: 0, x: 50 }}
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
                             className="relative hidden lg:flex items-center justify-center"
                         >
-                            <div className="relative w-full max-w-[500px] aspect-square">
-                                {/* Circular collage container */}
-                                <div className="absolute inset-0 rounded-full overflow-hidden shadow-2xl">
-                                    {/* Grid of images */}
-                                    <div className="grid grid-cols-4 grid-rows-4 gap-1 w-full h-full p-8">
-                                        {[
-                                            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1557862921-37829c790f19?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=faces",
-                                            "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop&crop=faces",
-                                        ].map((img, idx) => (
+                            <div className="relative w-full max-w-[500px] aspect-[4/3] p-4">
+                                {/* Grid Container */}
+                                <div className="grid grid-cols-5 gap-2 w-full h-full">
+                                    {/* 
+                                        Tooth Pattern (5x5 grid):
+                                        . X X X .  (Row 0: 1,2,3)
+                                        X X X X X  (Row 1: 5-9)
+                                        X X X X X  (Row 2: 10-14)
+                                        X . X . X  (Row 3: 15,17,19)
+                                        X . X . X  (Row 4: 20,22,24)
+
+                                        0, 1, 1, 1, 0,
+                                        1, 1, 1, 1, 1,
+                                        1, 1, 1, 1, 1,
+                                        1, 0, 1, 0, 1,
+                                        1, 0, 1, 0, 1
+
+                                       
+                                    */}
+                                    {[
+                                        0, 1, 1, 1, 0,
+                                        1, 1, 1, 1, 1,
+                                        1, 1, 1, 1, 1,
+                                        1, 0, 1, 0, 1,
+                                        1, 0, 1, 0, 1
+                                    ].map((isActive, idx) => {
+                                        if (!isActive) return <div key={idx}></div>;
+
+                                        // Image pool
+                                        const images = [
+                                            "GNA Dental/homepage2/2.jpg",
+                                            "GNA Dental/homepage2/3.jpg",
+                                            "GNA Dental/homepage2/4.jpg",
+                                            "GNA Dental/homepage2/5.jpg",
+                                            "GNA Dental/homepage2/sm1.jpg",
+                                            "GNA Dental/homepage2/5.jpg",
+                                            "GNA Dental/homepage2/4.jpg",
+                                            "GNA Dental/homepage2/3.jpg",
+                                            "GNA Dental/homepage2/2.jpg",
+                                            "GNA Dental/homepage2/sm1.jpg",
+                                            "GNA Dental/homepage2/after2.png",
+                                            "GNA Dental/homepage2/after3.png",
+                                            "GNA Dental/homepage2/after4.png",
+                                            "GNA Dental/homepage2/sm1.jpg",
+                                            "GNA Dental/homepage2/2.jpg",
+                                            "GNA Dental/homepage2/3.jpg",
+                                            "GNA Dental/homepage2/4.jpg",
+                                            "GNA Dental/homepage2/5.jpg",
+                                            "GNA Dental/homepage2/sm1.jpg",
+                                            "GNA Dental/homepage2/after2.png",
+                                            "GNA Dental/homepage2/after3.png",
+                                            "GNA Dental/homepage2/after4.png",
+                                            "GNA Dental/homepage2/sm1.jpg",
+                                            "GNA Dental/homepage2/2.jpg",
+
+                                        ];
+
+                                        const imgUrl = images[idx % images.length];
+
+                                        return (
                                             <motion.div
                                                 key={idx}
-                                                initial={{ opacity: 0, scale: 0.8 }}
+                                                initial={{ opacity: 0, scale: 0 }}
                                                 animate={{ opacity: 1, scale: 1 }}
-                                                transition={{ delay: 0.5 + idx * 0.03, duration: 0.3 }}
-                                                className="relative rounded-lg overflow-hidden bg-gray-200 shadow-sm hover:scale-105 transition-transform duration-300"
+                                                transition={{
+                                                    delay: 0.1 + (idx * 0.02), // Ripple effect
+                                                    type: "spring",
+                                                    stiffness: 200,
+                                                    damping: 15
+                                                }}
+                                                whileHover={{ scale: 1.1, zIndex: 10 }}
+                                                className="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer"
                                             >
                                                 <img
-                                                    src={img}
-                                                    alt={`Happy patient ${idx + 1}`}
+                                                    src={imgUrl}
+                                                    alt={`Patient ${idx}`}
                                                     className="w-full h-full object-cover"
                                                 />
                                             </motion.div>
-                                        ))}
-                                    </div>
-                                    {/* Central highlight image */}
-                                    <motion.div
-                                        initial={{ opacity: 0, scale: 0.5 }}
-                                        animate={{ opacity: 1, scale: 1 }}
-                                        transition={{ delay: 1, duration: 0.5 }}
-                                        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-2xl overflow-hidden shadow-2xl border-4 border-white z-10"
-                                    >
-                                        <img
-                                            src="/GNA Dental/Icons/Dr-Naveetha.jpg"
-                                            alt="Featured Doctor"
-                                            className="w-full h-full object-cover"
-                                        />
-                                    </motion.div>
+                                        );
+                                    })}
                                 </div>
 
-                                {/* Decorative elements */}
-                                <div className="absolute -top-4 -right-4 w-24 h-24 bg-gnathos-primary/20 rounded-full blur-2xl"></div>
-                                <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-teal-500/20 rounded-full blur-2xl"></div>
+                                {/* Decorative Glows */}
+                                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gnathos-primary/5 rounded-full blur-[80px] -z-10"></div>
                             </div>
                         </motion.div>
                     </div>
                 </div>
             </section>
+
+            {/* example */}
+
+
+
+
+
+
+
+
 
             {/* Running Stats Marquee */}
             <div className="bg-gnathos-primary py-2 sm:py-3 overflow-hidden relative">
@@ -310,114 +345,92 @@ const Homepage2 = () => {
                 </div>
             </div>
 
-            {/* Technology - Advanced Dental Solutions (Dark Theme) */}
-            <section className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-[#001817] via-[#002b2a] to-[#001817] relative overflow-hidden">
-                {/* Animated gradient orbs */}
-                <div className="absolute top-20 left-10 w-72 h-72 bg-gnathos-primary/10 rounded-full blur-3xl animate-pulse"></div>
-                <div className="absolute bottom-20 right-10 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
-                {/* Decorative Background Elements */}
-                <div className="absolute inset-0 opacity-[0.05]">
-                    <svg className="w-full h-full" viewBox="0 0 1000 1000" preserveAspectRatio="none">
-                        <path d="M 0,500 Q 250,300 500,500 T 1000,500" stroke="#00bbb0" strokeWidth="2" fill="none" opacity="0.3">
-                            <animate attributeName="d"
-                                values="M 0,500 Q 250,300 500,500 T 1000,500;M 0,500 Q 250,400 500,500 T 1000,500;M 0,500 Q 250,300 500,500 T 1000,500"
-                                dur="8s"
-                                repeatCount="indefinite" />
-                        </path>
-                    </svg>
-                </div>
 
-                {/* Floating particles */}
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    {[...Array(20)].map((_, i) => (
-                        <div
-                            key={i}
-                            className="absolute w-1 h-1 bg-gnathos-primary/20 rounded-full"
-                            style={{
-                                left: `${Math.random() * 100}%`,
-                                top: `${Math.random() * 100}%`,
-                                animation: `float ${5 + Math.random() * 10}s ease-in-out infinite`,
-                                animationDelay: `${Math.random() * 5}s`
-                            }}
-                        ></div>
-                    ))}
-                </div>
-
+            {/* Technology - Advanced Dental Solutions (Grey Theme) */}
+            <section className="py-16 sm:py-20 md:py-24 bg-gray-50 relative overflow-hidden">
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
-                    <div className="text-center mb-16">
+                    <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                        {/* Left Side: Content */}
                         <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
+                            initial={{ opacity: 0, x: -30 }}
+                            whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
+                            transition={{ duration: 0.8 }}
                         >
-                            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-6">
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-6 leading-tight">
                                 we are equipped with <br />
                                 <span className="text-gnathos-primary">world's most advanced</span><br />
                                 dental technology
                             </h2>
-                            <p className="text-gray-300 text-lg max-w-3xl mx-auto leading-relaxed">
+                            <p className="text-gray-600 text-lg leading-relaxed mb-10">
                                 Experience precision dentistry with state-of-the-art equipment imported from Germany and the USA.
                                 Our advanced technology ensures painless, precise, and premium care.
                             </p>
+
+                            <div className="grid sm:grid-cols-2 gap-x-6 gap-y-8">
+                                {[
+                                    { title: "3D Digital Smile Design", desc: "Visualize your perfect smile before treatment begins" },
+                                    { title: "Guided Implant Surgery", desc: "Computer-guided precision for perfect implant placement" },
+                                    { title: "Painless Laser Dentistry", desc: "Advanced laser technology for comfortable treatments" },
+                                    { title: "Class B Autoclave", desc: "Hospital-grade sterilization for complete safety" },
+                                    { title: "Microscope Root Canals", desc: "Enhanced precision with microscopic visualization" },
+                                    { title: "Same Day Implants", desc: "Immediate loading protocols for instant results" }
+                                ].map((tech, idx) => (
+                                    <div key={idx} className="flex gap-4 group">
+                                        <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center text-gnathos-primary font-bold shadow-sm border border-gray-100 group-hover:bg-gnathos-primary group-hover:text-white transition-colors duration-300 flex-shrink-0">
+                                            {idx + 1}
+                                        </div>
+                                        <div>
+                                            <h4 className="text-lg font-bold text-gray-900 group-hover:text-gnathos-primary transition-colors leading-tight mb-1">{tech.title}</h4>
+                                            <p className="text-gray-500 text-xs leading-relaxed">{tech.desc}</p>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+
+                            <div className="mt-12">
+                                <Link to="/technology">
+                                    <Button className="bg-gnathos-primary hover:bg-gnathos-primary/90 text-white font-bold rounded-full px-10 py-6 shadow-xl hover:shadow-2xl hover:scale-105 transition-all">
+                                        Explore Our Technology
+                                        <ArrowRight className="ml-2 w-5 h-5" />
+                                    </Button>
+                                </Link>
+                            </div>
+                        </motion.div>
+
+                        {/* Right Side: Image */}
+                        <motion.div
+                            initial={{ opacity: 0, x: 30 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 0.8 }}
+                            className="relative h-full min-h-[500px] lg:min-h-[700px] rounded-3xl overflow-hidden shadow-2xl group"
+                        >
+                            <img
+                                src="public/GNA Dental/homepage2/oral_surgery.jpg"
+                                alt="Advanced Dental Technology"
+                                className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+
+                            <div className="absolute bottom-8 left-8 right-8 text-white">
+                                <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20">
+                                    <div className="flex items-center gap-4 mb-2">
+                                        <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
+                                        <span className="font-bold uppercase tracking-wider text-sm">German Technology</span>
+                                    </div>
+                                    <p className="text-gray-200 text-sm">
+                                        Our clinic features the latest dental innovations ensuring the highest standard of care for every patient.
+                                    </p>
+                                </div>
+                            </div>
                         </motion.div>
                     </div>
-
-                    <div className="relative max-w-6xl mx-auto">
-                        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10">
-                            {[
-                                { number: "01", title: "3D Digital Smile Design", desc: "Visualize your perfect smile before treatment begins with advanced digital planning" },
-                                { number: "02", title: "Guided Implant Surgery", desc: "Computer-guided precision for perfect implant placement every time" },
-                                { number: "03", title: "Painless Laser Dentistry", desc: "Advanced laser technology for comfortable, precise treatments" },
-                                { number: "04", title: "Class B Autoclave", desc: "Hospital-grade sterilization ensuring your complete safety" },
-                                { number: "05", title: "Microscope Root Canals", desc: "Enhanced precision with microscopic visualization technology" },
-                                { number: "06", title: "Same Day Implants", desc: "Immediate loading protocols for instant, life-changing results" }
-                            ].map((tech, idx) => (
-                                <motion.div
-                                    key={idx}
-                                    initial={{ opacity: 0, y: 30 }}
-                                    whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: idx * 0.1 }}
-                                    className="group relative"
-                                >
-                                    <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gnathos-primary rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg group-hover:scale-110 transition-transform z-10">
-                                        {tech.number}
-                                    </div>
-                                    <div className="bg-[#001817]/60 backdrop-blur-xl border border-gnathos-primary/20 hover:border-gnathos-primary/50 shadow-2xl rounded-2xl p-6 pt-10 transition-all duration-300 h-full">
-                                        <h3 className="text-xl font-bold text-white mb-3 group-hover:text-gnathos-primary transition-colors">
-                                            {tech.title}
-                                        </h3>
-                                        <p className="text-gray-400 text-sm leading-relaxed">
-                                            {tech.desc}
-                                        </p>
-                                    </div>
-                                </motion.div>
-                            ))}
-                        </div>
-                    </div>
-
-                    <motion.div
-                        initial={{ opacity: 0 }}
-                        whileInView={{ opacity: 1 }}
-                        viewport={{ once: true }}
-                        className="text-center mt-12"
-                    >
-                        <Link to="/technology">
-                            <Button className="bg-gnathos-primary hover:bg-gnathos-primary/90 text-white font-bold rounded-full px-10 py-6 shadow-xl hover:shadow-2xl hover:scale-105 transition-all">
-                                Explore Our Technology
-                                <ArrowRight className="ml-2 w-5 h-5" />
-                            </Button>
-                        </Link>
-                    </motion.div>
                 </div>
             </section>
 
-            {/* Awards & Recognition Section - Premium Light */}
-            <section className="py-12 sm:py-16 md:py-20 bg-[radial-gradient(circle_at_top_left,_var(--tw-gradient-stops))] from-teal-50/40 via-white to-white relative overflow-hidden">
-                {/* Premium Background Elements */}
-                <div className="absolute inset-0 opacity-[0.015] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#00bbb0 1px, transparent 1px)', backgroundSize: '30px 30px' }}></div>
-                <div className="absolute top-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-gnathos-primary/10 rounded-full blur-[100px] opacity-30"></div>
-                <div className="absolute bottom-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-teal-500/10 rounded-full blur-[100px] opacity-30"></div>
+            {/* Awards & Recognition Section - Clean White Design */}
+            <section className="py-12 sm:py-16 md:py-20 bg-white relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     {/* Main Award Banner */}
@@ -539,17 +552,13 @@ const Homepage2 = () => {
                     </motion.div>
                 </div>
             </section >
-            {/* Services Showcase - Flip Card Design (Dark Theme) */}
-            < section className="py-10 sm:py-12 md:py-16 bg-gradient-to-b from-[#001817] via-[#002b2a] to-[#001817] relative overflow-hidden" >
-                {/* Dotted Pattern Overlay */}
-                < div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle, white 1px, transparent 1px)', backgroundSize: '20px 20px' }}></div >
-                <div className="absolute top-0 left-0 w-96 h-96 bg-gnathos-primary/10 rounded-full blur-3xl"></div>
-                <div className="absolute bottom-0 right-0 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl"></div>
+            {/* Services Showcase - Flip Card Design (Grey Theme) */}
+            < section className="py-10 sm:py-12 md:py-16 bg-gray-50 relative overflow-hidden" >
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
                     <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 relative z-10">
-                        <Badge className="bg-gnathos-primary/20 text-gnathos-primary hover:bg-gnathos-primary/30 mb-4 border border-gnathos-primary/30 text-white">Our Expertise</Badge>
-                        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6"><span className="text-gnathos-primary">Advanced</span> Dental Solutions</h2>
-                        <p className="text-gray-300 text-base sm:text-lg">We merge art and science to create stunning smiles. Choose from our specialized treatments designed for your unique needs.</p>
+                        <Badge className="bg-gnathos-primary/20 text-gnathos-primary hover:bg-gnathos-primary/30 mb-4 border border-gnathos-primary/30 text-gray-900">Our Expertise</Badge>
+                        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6"><span className="text-gnathos-primary">Advanced</span> Dental Solutions</h2>
+                        <p className="text-gray-600 text-base sm:text-lg">We merge art and science to create stunning smiles. Choose from our specialized treatments designed for your unique needs.</p>
                     </div>
 
                     <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
@@ -602,14 +611,8 @@ const Homepage2 = () => {
                 </div>
             </section >
 
-            {/* Complete Dental Care Solutions - Premium Light */}
-            <section className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-[#f8fafc] via-white to-teal-50/30 relative overflow-hidden">
-                {/* Premium Background Elements */}
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(0,187,176,0.06)_0%,_transparent_50%)]"></div>
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(20,184,166,0.04)_0%,_transparent_50%)]"></div>
-                <div className="absolute inset-0 opacity-[0.015] pointer-events-none" style={{ backgroundImage: 'linear-gradient(#00bbb0 0.5px, transparent 0.5px), linear-gradient(90deg, #00bbb0 0.5px, transparent 0.5px)', backgroundSize: '60px 60px' }}></div>
-                <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-gnathos-primary/5 rounded-full blur-[100px]"></div>
-                <div className="absolute bottom-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-teal-500/5 rounded-full blur-[100px]"></div>
+            {/* Complete Dental Care Solutions - Clean White */}
+            <section className="py-16 sm:py-20 md:py-24 bg-white relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="text-center mb-12 sm:mb-16">
@@ -833,13 +836,8 @@ const Homepage2 = () => {
             </section >
 
 
-            {/* Meet Our Team - Dark Theme (Checkered Flow) */}
-            < section className="py-10 sm:py-12 md:py-16 bg-gradient-to-br from-[#001817] via-[#002b2a] to-[#001817] relative overflow-hidden" >
-                {/* Radial Gradient Overlay */}
-                < div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-gnathos-primary/10 via-transparent to-transparent" ></div >
-                {/* Decorative Elements */}
-                < div className="absolute top-0 left-0 w-48 sm:w-72 h-48 sm:h-72 bg-gnathos-primary/5 rounded-full blur-3xl" ></div >
-                <div className="absolute bottom-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-teal-500/5 rounded-full blur-3xl"></div>
+            {/* Meet Our Team - Grey Theme */}
+            < section className="py-10 sm:py-12 md:py-16 bg-gray-50 relative overflow-hidden" >
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="text-center mb-12 sm:mb-16">
@@ -851,10 +849,10 @@ const Homepage2 = () => {
                             <Badge className="bg-gnathos-primary/20 text-gnathos-primary hover:bg-gnathos-primary/30 mb-4 border border-gnathos-primary/30 px-4 py-1.5">
                                 Our Experts
                             </Badge>
-                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4">
+                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
                                 Meet Our <span className="text-gnathos-primary">Expert Dental Team</span>
                             </h2>
-                            <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto px-4">
+                            <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto px-4">
                                 Our experienced dental professionals are committed to providing top-quality care for a healthy and confident smile.
                             </p>
                         </motion.div>
@@ -970,12 +968,8 @@ const Homepage2 = () => {
             </section >
 
             {/* Our Work Section */}
-            {/* Our Work - Premium Light Design */}
-            <section className="py-16 sm:py-20 md:py-24 bg-gradient-to-b from-white via-slate-50 to-white relative overflow-hidden">
-                {/* Background Textures */}
-                <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#00bbb0 1.5px, transparent 1.5px)', backgroundSize: '40px 40px' }}></div>
-                <div className="absolute top-1/2 left-0 w-80 h-80 bg-gnathos-primary/5 rounded-full blur-[100px]"></div>
-                <div className="absolute top-1/2 right-0 w-80 h-80 bg-teal-500/5 rounded-full blur-[100px]"></div>
+            {/* Our Work - Clean White Design */}
+            <section className="py-16 sm:py-20 md:py-24 bg-white relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="text-center mb-12 sm:mb-16">
@@ -1036,36 +1030,12 @@ const Homepage2 = () => {
             </section>
 
             {/* Why Choose Gnathos Dental */}
-            {/* Why Choose Gnathos Dental - Dark Theme */}
-            <section className="py-10 sm:py-12 md:py-16 bg-gradient-to-br from-[#001817] via-[#002b2a] to-[#001817] relative overflow-hidden">
-                {/* Animated gradient orbs */}
-                <div className="absolute top-10 right-10 w-64 h-64 bg-gnathos-primary/10 rounded-full blur-3xl animate-pulse"></div>
-                <div className="absolute bottom-10 left-10 w-80 h-80 bg-teal-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
-
-                {/* Decorative grid pattern */}
-                <div className="absolute inset-0 opacity-[0.05]">
-                    <div className="absolute inset-0" style={{ backgroundImage: 'linear-gradient(#00bbb0 1px, transparent 1px), linear-gradient(90deg, #00bbb0 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
-                </div>
-
-                {/* Floating particles */}
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    {[...Array(12)].map((_, i) => (
-                        <div
-                            key={i}
-                            className="absolute w-1 h-1 bg-gnathos-primary/30 rounded-full"
-                            style={{
-                                left: `${Math.random() * 100}%`,
-                                top: `${Math.random() * 100}%`,
-                                animation: `float ${10 + Math.random() * 15}s ease-in-out infinite`,
-                                animationDelay: `${Math.random() * 5}s`
-                            }}
-                        ></div>
-                    ))}
-                </div>
+            {/* Why Choose Gnathos Dental - Grey Theme */}
+            <section className="py-10 sm:py-12 md:py-16 bg-gray-50 relative overflow-hidden">
 
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
                     <div className="text-center mb-12 sm:mb-16">
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-2">
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mb-2">
                             Why Choose <span className="text-gnathos-primary relative">Us?
                                 <div className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-gnathos-primary to-transparent"></div>
                             </span>
@@ -1081,14 +1051,14 @@ const Homepage2 = () => {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.1 }}
-                                className="bg-[#001817]/40 backdrop-blur-xl rounded-2xl p-6 shadow-xl border border-gnathos-primary/10 hover:border-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
+                                className="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 ring-1 ring-gray-100 hover:ring-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
                             >
                                 <div className="w-16 h-16 bg-gradient-to-br from-cyan-400 to-cyan-600 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                     <Clock className="w-8 h-8 text-white" />
                                 </div>
                                 <div>
-                                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-gnathos-primary transition-colors">Less Time in the Chair</h3>
-                                    <p className="text-gray-300 leading-relaxed text-sm">
+                                    <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-gnathos-primary transition-colors">Less Time in the Chair</h3>
+                                    <p className="text-gray-600 leading-relaxed text-sm">
                                         Advanced technology and efficient procedures ensure faster treatments without compromising quality, saving you valuable time.
                                     </p>
                                 </div>
@@ -1100,14 +1070,14 @@ const Homepage2 = () => {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.2 }}
-                                className="bg-[#001817]/40 backdrop-blur-xl rounded-2xl p-6 shadow-xl border border-gnathos-primary/10 hover:border-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
+                                className="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 ring-1 ring-gray-100 hover:ring-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
                             >
                                 <div className="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                     <Activity className="w-8 h-8 text-white" />
                                 </div>
                                 <div>
-                                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-gnathos-primary transition-colors">More Efficient</h3>
-                                    <p className="text-gray-300 leading-relaxed text-sm">
+                                    <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-gnathos-primary transition-colors">More Efficient</h3>
+                                    <p className="text-gray-600 leading-relaxed text-sm">
                                         Streamlined processes and state-of-the-art equipment deliver superior results with minimal visits and maximum comfort.
                                     </p>
                                 </div>
@@ -1119,14 +1089,14 @@ const Homepage2 = () => {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.3 }}
-                                className="bg-[#001817]/40 backdrop-blur-xl rounded-2xl p-6 shadow-xl border border-gnathos-primary/10 hover:border-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
+                                className="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 ring-1 ring-gray-100 hover:ring-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
                             >
                                 <div className="w-16 h-16 bg-gradient-to-br from-red-400 to-red-600 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                     <Award className="w-8 h-8 text-white" />
                                 </div>
                                 <div>
-                                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-gnathos-primary transition-colors">Longer Lasting</h3>
-                                    <p className="text-gray-300 leading-relaxed text-sm">
+                                    <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-gnathos-primary transition-colors">Longer Lasting</h3>
+                                    <p className="text-gray-600 leading-relaxed text-sm">
                                         Premium materials and expert craftsmanship ensure your dental work stands the test of time with lifetime warranties.
                                     </p>
                                 </div>
@@ -1138,14 +1108,14 @@ const Homepage2 = () => {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.4 }}
-                                className="bg-[#001817]/40 backdrop-blur-xl rounded-2xl p-6 shadow-xl border border-gnathos-primary/10 hover:border-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
+                                className="bg-white rounded-2xl p-6 shadow-xl border border-gray-100 ring-1 ring-gray-100 hover:ring-gnathos-primary/30 transition-all duration-300 flex items-start gap-5 group hover:-translate-x-2"
                             >
                                 <div className="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                     <Star className="w-8 h-8 text-white" />
                                 </div>
                                 <div>
-                                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-gnathos-primary transition-colors">More Comfortable Experience</h3>
-                                    <p className="text-gray-300 leading-relaxed text-sm">
+                                    <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-gnathos-primary transition-colors">More Comfortable Experience</h3>
+                                    <p className="text-gray-600 leading-relaxed text-sm">
                                         Painless dentistry with advanced anesthesia techniques and a calming environment for stress-free treatments.
                                     </p>
                                 </div>
