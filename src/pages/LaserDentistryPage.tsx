@@ -10,34 +10,34 @@ import CallToAction from "@/components/CallToAction";
 
 const LaserDentistryPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Laser Dentistry' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'Laser Dentistry' }];
 
   const faqItems = [
-  {
-    question: "What is laser dentistry and how does it work?",
-    answer: "Laser dentistry uses focused light beams to perform various dental procedures. The laser energy precisely removes or reshapes tissue, sterilizes areas, and promotes healing. It's minimally invasive, often painless, and reduces the need for traditional dental tools like drills and scalpels."
-  },
-  {
-    question: "Is laser dentistry painful?",
-    answer: "Laser dentistry is typically much more comfortable than traditional methods. Most procedures require little to no anesthesia, as the laser seals nerve endings and blood vessels simultaneously. Patients often experience minimal to no discomfort during and after treatment."
-  },
-  {
-    question: "What procedures can be performed with laser dentistry in Hyderabad?",
-    answer: "At Gnathos Dental, we use lasers for cavity detection and treatment, gum disease therapy, soft tissue procedures, teeth whitening, root canal treatment, biopsy procedures, and frenectomy. Lasers can also be used for crown lengthening and gum contouring."
-  },
-  {
-    question: "How long does laser dental treatment take?",
-    answer: "Laser dental procedures are often faster than traditional methods. Simple procedures like cavity treatment or gum contouring can take 15-30 minutes, while more complex treatments may take 45-90 minutes. The precise nature of lasers often reduces treatment time significantly."
-  },
-  {
-    question: "What are the benefits of laser dentistry over traditional methods?",
-    answer: "Laser dentistry offers reduced pain, minimal bleeding, faster healing, reduced need for anesthesia, precise treatment, sterilization of treated areas, minimal swelling, and often no need for sutures. Recovery time is typically much shorter than traditional procedures."
-  },
-  {
-    question: "Are there any risks or side effects with laser dentistry?",
-    answer: "Laser dentistry is very safe when performed by trained professionals. Potential side effects are minimal and may include temporary sensitivity or mild discomfort. Our laser specialists at Gnathos Dental are highly trained in safe laser techniques and protocols."
-  }];
+    {
+      question: "What is laser dentistry and how does it work?",
+      answer: "Laser dentistry uses focused light beams to perform various dental procedures. The laser energy precisely removes or reshapes tissue, sterilizes areas, and promotes healing. It's minimally invasive, often painless, and reduces the need for traditional dental tools like drills and scalpels."
+    },
+    {
+      question: "Is laser dentistry painful?",
+      answer: "Laser dentistry is typically much more comfortable than traditional methods. Most procedures require little to no anesthesia, as the laser seals nerve endings and blood vessels simultaneously. Patients often experience minimal to no discomfort during and after treatment."
+    },
+    {
+      question: "What procedures can be performed with laser dentistry in Hyderabad?",
+      answer: "At Gnathos Dental, we use lasers for cavity detection and treatment, gum disease therapy, soft tissue procedures, teeth whitening, root canal treatment, biopsy procedures, and frenectomy. Lasers can also be used for crown lengthening and gum contouring."
+    },
+    {
+      question: "How long does laser dental treatment take?",
+      answer: "Laser dental procedures are often faster than traditional methods. Simple procedures like cavity treatment or gum contouring can take 15-30 minutes, while more complex treatments may take 45-90 minutes. The precise nature of lasers often reduces treatment time significantly."
+    },
+    {
+      question: "What are the benefits of laser dentistry over traditional methods?",
+      answer: "Laser dentistry offers reduced pain, minimal bleeding, faster healing, reduced need for anesthesia, precise treatment, sterilization of treated areas, minimal swelling, and often no need for sutures. Recovery time is typically much shorter than traditional procedures."
+    },
+    {
+      question: "Are there any risks or side effects with laser dentistry?",
+      answer: "Laser dentistry is very safe when performed by trained professionals. Potential side effects are minimal and may include temporary sensitivity or mild discomfort. Our laser specialists at Gnathos Dental are highly trained in safe laser techniques and protocols."
+    }];
 
   return (
     <div className="min-h-screen bg-white">
@@ -78,19 +78,23 @@ const LaserDentistryPage = () => {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
-               <img src="\GNA Dental\laser-technology.png"
-                alt="Clear Aligners Treatment - Invisible Braces"
-                className="w-full h-full object-cover rounded-2xl" />
+                <img src="\GNA Dental\laser-technology.png"
+                  alt="Clear Aligners Treatment - Invisible Braces"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
 

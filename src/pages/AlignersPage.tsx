@@ -12,34 +12,34 @@ import Footer from "@/components/Footer";
 
 const AlignersPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Clear Aligners' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'Clear Aligners' }];
 
   const faqItems = [
-  {
-    question: "What are clear aligners and how do they work?",
-    answer: "Clear aligners are transparent, removable orthodontic devices that gradually straighten teeth. Made from medical-grade plastic, they apply gentle pressure to move teeth into their desired positions. Each set of aligners is custom-made and worn for about 20-22 hours daily, with new aligners every 1-2 weeks."
-  },
-  {
-    question: "How long does clear aligner treatment take in Hyderabad?",
-    answer: "Clear aligner treatment typically takes 6-18 months depending on the complexity of your case. Simple misalignments may be corrected in as little as 6 months, while more complex cases may require up to 24 months. Our orthodontists in Hyderabad provide personalized treatment timelines during consultation."
-  },
-  {
-    question: "Are clear aligners better than traditional braces?",
-    answer: "Clear aligners offer several advantages including being nearly invisible, removable for eating and cleaning, more comfortable with no brackets or wires, and fewer office visits. However, traditional braces may be better for complex cases. Our specialists will recommend the best option for your specific needs."
-  },
-  {
-    question: "What is the cost of clear aligners treatment in Hyderabad?",
-    answer: "The cost of clear aligners varies based on treatment complexity and duration. At Gnathos Dental, we offer competitive pricing for premium aligner systems. We provide detailed cost estimates during consultation and offer flexible payment plans to make treatment affordable."
-  },
-  {
-    question: "Can I eat and drink with clear aligners?",
-    answer: "You should remove clear aligners when eating or drinking anything other than plain water. This prevents staining and damage to the aligners. One of the major advantages is that you can eat all your favorite foods without restrictions, unlike traditional braces."
-  },
-  {
-    question: "How do I clean and maintain my clear aligners?",
-    answer: "Clean your aligners daily with lukewarm water and a soft toothbrush. Use special cleaning crystals or denture cleaners for deep cleaning. Avoid hot water, colored soaps, or harsh chemicals. Always brush your teeth before putting aligners back in to maintain good oral hygiene."
-  }];
+    {
+      question: "What are clear aligners and how do they work?",
+      answer: "Clear aligners are transparent, removable orthodontic devices that gradually straighten teeth. Made from medical-grade plastic, they apply gentle pressure to move teeth into their desired positions. Each set of aligners is custom-made and worn for about 20-22 hours daily, with new aligners every 1-2 weeks."
+    },
+    {
+      question: "How long does clear aligner treatment take in Hyderabad?",
+      answer: "Clear aligner treatment typically takes 6-18 months depending on the complexity of your case. Simple misalignments may be corrected in as little as 6 months, while more complex cases may require up to 24 months. Our orthodontists in Hyderabad provide personalized treatment timelines during consultation."
+    },
+    {
+      question: "Are clear aligners better than traditional braces?",
+      answer: "Clear aligners offer several advantages including being nearly invisible, removable for eating and cleaning, more comfortable with no brackets or wires, and fewer office visits. However, traditional braces may be better for complex cases. Our specialists will recommend the best option for your specific needs."
+    },
+    {
+      question: "What is the cost of clear aligners treatment in Hyderabad?",
+      answer: "The cost of clear aligners varies based on treatment complexity and duration. At Gnathos Dental, we offer competitive pricing for premium aligner systems. We provide detailed cost estimates during consultation and offer flexible payment plans to make treatment affordable."
+    },
+    {
+      question: "Can I eat and drink with clear aligners?",
+      answer: "You should remove clear aligners when eating or drinking anything other than plain water. This prevents staining and damage to the aligners. One of the major advantages is that you can eat all your favorite foods without restrictions, unlike traditional braces."
+    },
+    {
+      question: "How do I clean and maintain my clear aligners?",
+      answer: "Clean your aligners daily with lukewarm water and a soft toothbrush. Use special cleaning crystals or denture cleaners for deep cleaning. Avoid hot water, colored soaps, or harsh chemicals. Always brush your teeth before putting aligners back in to maintain good oral hygiene."
+    }];
 
   return (
     <div className="min-h-screen bg-white">
@@ -78,24 +78,28 @@ const AlignersPage = () => {
                   <br />With Clear Aligners!
                 </h1>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                 Advanced Clear Aligners in Hyderabad for a Confident, Perfect Smile
-Gnathos Dental Clinic offers cutting-edge clear aligner solutions that gently and precisely move your teeth into perfect alignment. With customised treatment plans, digital scanning, and continuous expert supervision, we ensure faster results and superior comfort. Choose us for modern, hassle-free clear aligners in Hyderabad and start your journey toward a beautifully aligned smile—without braces
+                  Advanced Clear Aligners in Hyderabad for a Confident, Perfect Smile
+                  Gnathos Dental Clinic offers cutting-edge clear aligner solutions that gently and precisely move your teeth into perfect alignment. With customised treatment plans, digital scanning, and continuous expert supervision, we ensure faster results and superior comfort. Choose us for modern, hassle-free clear aligners in Hyderabad and start your journey toward a beautifully aligned smile—without braces
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
                 <img src="\GNA Dental\Aligners.png"
-                alt="Clear Aligners Treatment - Invisible Braces"
-                className="w-full h-full object-cover rounded-2xl" />
+                  alt="Clear Aligners Treatment - Invisible Braces"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
           </div>

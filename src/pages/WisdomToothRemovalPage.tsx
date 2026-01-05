@@ -10,35 +10,35 @@ import CallToAction from '@/components/CallToAction';
 
 const WisdomToothRemovalPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Wisdom Tooth Removal' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'Wisdom Tooth Removal' }];
 
 
   const faqItems = [
-  {
-    question: 'Is wisdom tooth removal a painful procedure?',
-    answer: 'It is not painful at all since we use local or general anaesthesia based on the difficulty of extraction.'
-  },
-  {
-    question: 'What if I have one or more impacted wisdom teeth?',
-    answer: 'Our experienced maxillofacial surgeons specialize in complex impacted wisdom tooth extractions using advanced techniques to ensure safe removal.'
-  },
-  {
-    question: 'Is it necessary to remove wisdom teeth?',
-    answer: 'Not always, but removal is recommended when they cause pain, crowding, decay, or other dental issues. Our team will assess your specific case.'
-  },
-  {
-    question: 'What is the right age to get your impacted wisdom tooth extracted?',
-    answer: 'The ideal age is typically late teens to early twenties when the roots are not fully formed, making extraction easier and recovery faster.'
-  },
-  {
-    question: 'Why do wisdom teeth happen?',
-    answer: 'Wisdom teeth are evolutionary remnants from when our ancestors needed extra molars to chew coarse foods. Modern diets and smaller jaws make them largely unnecessary.'
-  },
-  {
-    question: 'Will I be able to eat after wisdom teeth extraction?',
-    answer: 'Yes, you\'ll start with soft foods and gradually return to normal diet within a few days to a week, following our post-operative care instructions.'
-  }];
+    {
+      question: 'Is wisdom tooth removal a painful procedure?',
+      answer: 'It is not painful at all since we use local or general anaesthesia based on the difficulty of extraction.'
+    },
+    {
+      question: 'What if I have one or more impacted wisdom teeth?',
+      answer: 'Our experienced maxillofacial surgeons specialize in complex impacted wisdom tooth extractions using advanced techniques to ensure safe removal.'
+    },
+    {
+      question: 'Is it necessary to remove wisdom teeth?',
+      answer: 'Not always, but removal is recommended when they cause pain, crowding, decay, or other dental issues. Our team will assess your specific case.'
+    },
+    {
+      question: 'What is the right age to get your impacted wisdom tooth extracted?',
+      answer: 'The ideal age is typically late teens to early twenties when the roots are not fully formed, making extraction easier and recovery faster.'
+    },
+    {
+      question: 'Why do wisdom teeth happen?',
+      answer: 'Wisdom teeth are evolutionary remnants from when our ancestors needed extra molars to chew coarse foods. Modern diets and smaller jaws make them largely unnecessary.'
+    },
+    {
+      question: 'Will I be able to eat after wisdom teeth extraction?',
+      answer: 'Yes, you\'ll start with soft foods and gradually return to normal diet within a few days to a week, following our post-operative care instructions.'
+    }];
 
 
   return (
@@ -67,29 +67,33 @@ const WisdomToothRemovalPage = () => {
                   🦷 Best Wisdom Tooth Removal in Hyderabad
                 </Badge>
                 <h1 className="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">
-                  Safe & Painless 
+                  Safe & Painless
                   <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent"> Wisdom Tooth </span>
                   Removal in Hyderabad
 
                 </h1>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                 Get expert care for impacted or painful wisdom teeth with Gnathos Dental Clinic’s advanced, minimally invasive extraction procedures. Our experienced oral surgeons ensure a smooth, comfortable, and quick recovery experience using modern imaging, gentle techniques, and strict sterilization protocols. If you’re dealing with jaw pain, swelling, or repeated infections, consult our specialists for safe and reliable wisdom tooth removal in Hyderabad — where precise diagnosis meets compassionate care.
-                  </p>
+                  Get expert care for impacted or painful wisdom teeth with Gnathos Dental Clinic’s advanced, minimally invasive extraction procedures. Our experienced oral surgeons ensure a smooth, comfortable, and quick recovery experience using modern imaging, gentle techniques, and strict sterilization protocols. If you’re dealing with jaw pain, swelling, or repeated infections, consult our specialists for safe and reliable wisdom tooth removal in Hyderabad — where precise diagnosis meets compassionate care.
+                </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
                 <img src="\GNA Dental\Safe & Painless-Wisdom-Tooth-Removal.png"
-                alt="Expert Wisdom Tooth Removal - Safe Extraction"
-                className="w-full h-full object-cover rounded-2xl" />
+                  alt="Expert Wisdom Tooth Removal - Safe Extraction"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
           </div>

@@ -10,8 +10,8 @@ import CallToAction from '@/components/CallToAction';
 
 const RootCanalPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Root Canal Treatment' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'Root Canal Treatment' }];
 
   const schemaData = {
     "@context": "https://schema.org",
@@ -42,30 +42,30 @@ const RootCanalPage = () => {
   };
 
   const faqItems = [
-  {
-    question: 'Is root canal treatment painful?',
-    answer: 'Modern root canal procedures are virtually painless. We use advanced local anesthesia techniques to ensure your comfort throughout the treatment. Most patients experience relief from pain after the procedure.'
-  },
-  {
-    question: 'How long does a root canal take?',
-    answer: 'Most root canal treatments can be completed in 1-2 visits, depending on the complexity of the case. Each appointment typically takes 60-90 minutes.'
-  },
-  {
-    question: 'What is the success rate of root canal treatment?',
-    answer: 'Root canal treatment has a very high success rate of over 95%. With proper care, a root canal treated tooth can last a lifetime.'
-  },
-  {
-    question: 'What are the alternatives to root canal treatment?',
-    answer: 'The main alternative is tooth extraction followed by replacement with a dental implant, bridge, or partial denture. However, saving your natural tooth with root canal treatment is usually the best option.'
-  },
-  {
-    question: 'How much does root canal treatment cost in Hyderabad?',
-    answer: 'The cost varies depending on the tooth location and complexity. We provide detailed cost estimates during consultation and offer flexible payment options.'
-  },
-  {
-    question: 'What should I expect after root canal treatment?',
-    answer: 'You may experience mild discomfort for a few days, which can be managed with over-the-counter pain medication. Most patients return to normal activities the next day.'
-  }];
+    {
+      question: 'Is root canal treatment painful?',
+      answer: 'Modern root canal procedures are virtually painless. We use advanced local anesthesia techniques to ensure your comfort throughout the treatment. Most patients experience relief from pain after the procedure.'
+    },
+    {
+      question: 'How long does a root canal take?',
+      answer: 'Most root canal treatments can be completed in 1-2 visits, depending on the complexity of the case. Each appointment typically takes 60-90 minutes.'
+    },
+    {
+      question: 'What is the success rate of root canal treatment?',
+      answer: 'Root canal treatment has a very high success rate of over 95%. With proper care, a root canal treated tooth can last a lifetime.'
+    },
+    {
+      question: 'What are the alternatives to root canal treatment?',
+      answer: 'The main alternative is tooth extraction followed by replacement with a dental implant, bridge, or partial denture. However, saving your natural tooth with root canal treatment is usually the best option.'
+    },
+    {
+      question: 'How much does root canal treatment cost in Hyderabad?',
+      answer: 'The cost varies depending on the tooth location and complexity. We provide detailed cost estimates during consultation and offer flexible payment options.'
+    },
+    {
+      question: 'What should I expect after root canal treatment?',
+      answer: 'You may experience mild discomfort for a few days, which can be managed with over-the-counter pain medication. Most patients return to normal activities the next day.'
+    }];
 
 
   return (
@@ -99,29 +99,33 @@ const RootCanalPage = () => {
                   🛠️ Best Root Canal Treatment in Hyderabad
                 </Badge>
                 <h1 className="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">
-                  Pain-Free 
+                  Pain-Free
 
                   <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent"> Root Canal </span>
                   Treatment in Hyderabad
                 </h1>
                 <p className="text-lg text-gray-600 leading-relaxed">
                   At Gnathos Dental Clinic, we specialise in gentle and advanced root canal procedures that save your natural tooth while eliminating pain and infection. Our expert endodontists use cutting-edge rotary technology, digital imaging, and precise techniques to ensure a comfortable, quick, and highly successful treatment experience. If you’re suffering from severe toothache or sensitivity, trust us for reliable and pain-free root canal treatment in Hyderabad, designed to restore your oral health with care and precision.
-                  </p>
+                </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
                 <img src="\GNA Dental\Save-Your-Natural-Tooth.png"
-                alt="Advanced Root Canal Treatment - Expert Care"
-                className="w-full h-full object-cover rounded-2xl" />
+                  alt="Advanced Root Canal Treatment - Expert Care"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
           </div>

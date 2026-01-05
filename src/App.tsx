@@ -50,8 +50,8 @@ const App = () =>
           <main className="flex-1">
             <Suspense fallback={<LoadingFallback />}>
               <Routes>
-                <Route path="/" element={<HomePage />} />
-                <Route path="/homepage2" element={<Homepage2 />} />
+                <Route path="/" element={<Homepage2 />} />
+                {/* <Route path="/homepage2" element={<Homepage2 />} /> */}
 
                 {/* Service Routes */}
                 <Route path="/dental-implant" element={<DentalImplantPage />} />

@@ -10,27 +10,27 @@ import CallToAction from '@/components/CallToAction';
 
 const DentalCrownsPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Dental Crowns & Bridges' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'Dental Crowns & Bridges' }];
 
 
   const faqItems = [
-  {
-    question: 'What is the cost of Dental Crown and Bridge Treatment?',
-    answer: 'The cost of dental crown and bridge treatment varies depending on the type of crown/bridge, complexity of the case, and individual requirements. Our team will provide a detailed cost estimate during your consultation.'
-  },
-  {
-    question: 'How long do dental crowns and bridges last?',
-    answer: 'With proper care and maintenance, dental crowns and bridges can last 10-15 years or even longer. Regular dental check-ups and good oral hygiene are essential for their longevity.'
-  },
-  {
-    question: 'Is the dental crown procedure painful?',
-    answer: 'The procedure is performed under local anesthesia to ensure your comfort. Most patients experience minimal discomfort during and after the treatment.'
-  },
-  {
-    question: 'What are the different types of dental crowns available?',
-    answer: 'We offer ceramic crowns for natural appearance and metal crowns for durability. Our dentist will recommend the best option based on your specific needs and the location of the tooth.'
-  }];
+    {
+      question: 'What is the cost of Dental Crown and Bridge Treatment?',
+      answer: 'The cost of dental crown and bridge treatment varies depending on the type of crown/bridge, complexity of the case, and individual requirements. Our team will provide a detailed cost estimate during your consultation.'
+    },
+    {
+      question: 'How long do dental crowns and bridges last?',
+      answer: 'With proper care and maintenance, dental crowns and bridges can last 10-15 years or even longer. Regular dental check-ups and good oral hygiene are essential for their longevity.'
+    },
+    {
+      question: 'Is the dental crown procedure painful?',
+      answer: 'The procedure is performed under local anesthesia to ensure your comfort. Most patients experience minimal discomfort during and after the treatment.'
+    },
+    {
+      question: 'What are the different types of dental crowns available?',
+      answer: 'We offer ceramic crowns for natural appearance and metal crowns for durability. Our dentist will recommend the best option based on your specific needs and the location of the tooth.'
+    }];
 
 
   return (
@@ -48,7 +48,8 @@ const DentalCrownsPage = () => {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.9",
-            "reviewCount": "1100" }
+            "reviewCount": "1100"
+          }
         }} />
 
 
@@ -72,19 +73,23 @@ const DentalCrownsPage = () => {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
                 <img src="\GNA Dental\Restore-Your-Smile-With-Dental-Crowns.png"
-                alt="Advanced Dental Crown Treatment - Expert Care"
-                className="w-full h-full object-cover rounded-2xl" />
+                  alt="Advanced Dental Crown Treatment - Expert Care"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
           </div>

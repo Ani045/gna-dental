@@ -12,8 +12,8 @@ import Footer from "@/components/Footer";
 
 const DentalImplantPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Dental Implants' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'Dental Implants' }];
 
   const schemaData = {
     "@context": "https://schema.org",
@@ -44,30 +44,30 @@ const DentalImplantPage = () => {
   };
 
   const faqItems = [
-  {
-    question: "What are dental implants and how do they work?",
-    answer: "Dental implants are titanium posts surgically placed into the jawbone to replace tooth roots. They provide a strong foundation for fixed or removable replacement teeth that are made to match your natural teeth. The implant fuses with your jawbone through a process called osseointegration, creating a stable base for the crown."
-  },
-  {
-    question: "Am I a candidate for dental implants in Hyderabad?",
-    answer: "Most adults with good general health and adequate jawbone density are candidates for dental implants. Our dental implant specialists in Hyderabad will evaluate your oral health, medical history, and jawbone condition through X-rays and examinations to determine if implants are right for you."
-  },
-  {
-    question: "How long do dental implants last?",
-    answer: "With proper care and maintenance, dental implants can last a lifetime. The crown on top may need replacement after 10-20 years due to normal wear, but the implant itself is designed to be a permanent solution. Regular dental check-ups and good oral hygiene are essential for longevity."
-  },
-  {
-    question: "What is the cost of dental implants in Hyderabad?",
-    answer: "The cost of dental implants varies based on the number of implants, type of restoration, and individual case complexity. At Gnathos Dental, we offer competitive pricing for the best dental implants in Hyderabad. We provide detailed cost estimates during consultation and offer flexible payment options."
-  },
-  {
-    question: "Is the dental implant procedure painful?",
-    answer: "Our dental implant procedures are performed under local anesthesia, making them virtually painless. Most patients experience minimal discomfort during and after the procedure. We use advanced techniques and provide comprehensive post-operative care instructions to ensure a comfortable recovery."
-  },
-  {
-    question: "How long does the dental implant process take?",
-    answer: "The complete dental implant process typically takes 3-6 months. This includes healing time for osseointegration. However, we offer same-day implants for suitable cases where temporary teeth can be placed immediately. The timeline varies based on individual healing and case complexity."
-  }];
+    {
+      question: "What are dental implants and how do they work?",
+      answer: "Dental implants are titanium posts surgically placed into the jawbone to replace tooth roots. They provide a strong foundation for fixed or removable replacement teeth that are made to match your natural teeth. The implant fuses with your jawbone through a process called osseointegration, creating a stable base for the crown."
+    },
+    {
+      question: "Am I a candidate for dental implants in Hyderabad?",
+      answer: "Most adults with good general health and adequate jawbone density are candidates for dental implants. Our dental implant specialists in Hyderabad will evaluate your oral health, medical history, and jawbone condition through X-rays and examinations to determine if implants are right for you."
+    },
+    {
+      question: "How long do dental implants last?",
+      answer: "With proper care and maintenance, dental implants can last a lifetime. The crown on top may need replacement after 10-20 years due to normal wear, but the implant itself is designed to be a permanent solution. Regular dental check-ups and good oral hygiene are essential for longevity."
+    },
+    {
+      question: "What is the cost of dental implants in Hyderabad?",
+      answer: "The cost of dental implants varies based on the number of implants, type of restoration, and individual case complexity. At Gnathos Dental, we offer competitive pricing for the best dental implants in Hyderabad. We provide detailed cost estimates during consultation and offer flexible payment options."
+    },
+    {
+      question: "Is the dental implant procedure painful?",
+      answer: "Our dental implant procedures are performed under local anesthesia, making them virtually painless. Most patients experience minimal discomfort during and after the procedure. We use advanced techniques and provide comprehensive post-operative care instructions to ensure a comfortable recovery."
+    },
+    {
+      question: "How long does the dental implant process take?",
+      answer: "The complete dental implant process typically takes 3-6 months. This includes healing time for osseointegration. However, we offer same-day implants for suitable cases where temporary teeth can be placed immediately. The timeline varies based on individual healing and case complexity."
+    }];
 
   return (
     <div className="min-h-screen bg-white">
@@ -91,29 +91,33 @@ const DentalImplantPage = () => {
                   🦷 Best Dental Implants in Hyderabad
                 </Badge>
                 <h1 className="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">
-                    Regain Your 
+                  Regain Your
 
                   <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent"> Smile </span>
                   <br />with the Best Dental Implant Treatment in Hyderabad
                 </h1>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                 At Gnathos Dental Clinic, we specialise in providing world-class dental implant solutions tailored to restore both function and confidence. Whether you’re missing a single tooth or need a full-arch replacement, our experienced implant team utilises the latest techniques and premium materials to deliver long-lasting, natural-looking results. Choose us for the best dental implant treatment in Hyderabad — where precision meets compassion and your smile is our top priority.
-                  </p>
+                  At Gnathos Dental Clinic, we specialise in providing world-class dental implant solutions tailored to restore both function and confidence. Whether you’re missing a single tooth or need a full-arch replacement, our experienced implant team utilises the latest techniques and premium materials to deliver long-lasting, natural-looking results. Choose us for the best dental implant treatment in Hyderabad — where precision meets compassion and your smile is our top priority.
+                </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
                 <img src="\GNA Dental\Bridge-The-Gap In-Your-Smile.png"
-                alt="Advanced Dental Implant Procedure - Expert Treatment"
-                className="w-full h-full object-cover rounded-2xl" />
+                  alt="Advanced Dental Implant Procedure - Expert Treatment"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
           </div>

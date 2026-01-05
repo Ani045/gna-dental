@@ -24,7 +24,7 @@ const Homepage2 = () => {
             title: "Dental Implants",
             description: "Permanent, natural-looking tooth replacement customized for you.",
             icon: "/GNA Dental/Icons/Dental-Implants.png",
-            link: "/dental-implants"
+            link: "/dental-implant"
         },
         {
             title: "Smile Design",
@@ -77,7 +77,7 @@ const Homepage2 = () => {
         "@type": "Dentist",
         "name": "Gnathos Dental",
         "description": "Premium dental clinic in Hyderabad offering advanced implants, smile design, and painless dentistry.",
-        "url": "https://www.gnathosdental.in/homepage2",
+        "url": "https://www.gnathosdental.in/",
         "telephone": "090006 66476",
         "priceRange": "₹₹",
         "address": {
@@ -115,7 +115,7 @@ const Homepage2 = () => {
                 title="Gnathos Dental | Premium Dental Care in Hyderabad"
                 description="Experience world-class painless dentistry. Implants, Aligners, and Smile Makeovers by top experts in Hyderabad."
                 keywords="luxury dentist hyderabad, best dental implants, invisible aligners, smile makeover"
-                canonical="https://gnathosdentalcare.com/homepage2"
+                canonical="https://gnathosdentalcare.com/"
                 schema={schemaData}
             />
 

@@ -10,34 +10,34 @@ import CallToAction from "@/components/CallToAction";
 
 const GeneralDentistryPage = () => {
   const breadcrumbItems = [
-  { label: 'Services', href: '/#services' },
-  { label: 'General Dentistry' }];
+    { label: 'Services', href: '/#services' },
+    { label: 'General Dentistry' }];
 
   const faqItems = [
-  {
-    question: "How often should I visit the dentist for general check-ups?",
-    answer: "For most patients, we recommend dental check-ups and cleanings every 6 months. However, some patients with specific oral health conditions may need more frequent visits. Our general dentistry team in Hyderabad will recommend the best schedule based on your individual oral health needs."
-  },
-  {
-    question: "What services are included in general dentistry?",
-    answer: "General dentistry includes preventive care like cleanings and exams, restorative treatments such as fillings and crowns, basic extractions, fluoride treatments, oral health education, and early detection of dental problems. At Gnathos Dental, we provide comprehensive general dental care for the whole family."
-  },
-  {
-    question: "Is general dentistry suitable for children?",
-    answer: "Absolutely! General dentistry includes family dentistry services for patients of all ages. We provide gentle, child-friendly dental care including preventive treatments, fluoride applications, dental sealants, and oral health education to help children develop good dental habits from an early age."
-  },
-  {
-    question: "What can I expect during a routine dental check-up?",
-    answer: "A routine dental check-up includes a thorough examination of your teeth, gums, and oral tissues, professional cleaning to remove plaque and tartar, oral cancer screening, X-rays if needed, and discussion of any treatment recommendations. We also provide personalized oral hygiene instructions."
-  },
-  {
-    question: "Do you accept dental insurance for general dentistry services?",
-    answer: "Yes, we accept most major dental insurance plans for general dentistry services. Our team will help verify your benefits and work with your insurance company to maximize your coverage. We also offer flexible payment options for treatments not covered by insurance."
-  },
-  {
-    question: "Can general dentistry help prevent serious dental problems?",
-    answer: "Yes! Preventive general dentistry is the best way to avoid serious dental problems. Regular check-ups, cleanings, and early treatment of minor issues can prevent costly and complex procedures later. Early detection and treatment save both your oral health and your budget."
-  }];
+    {
+      question: "How often should I visit the dentist for general check-ups?",
+      answer: "For most patients, we recommend dental check-ups and cleanings every 6 months. However, some patients with specific oral health conditions may need more frequent visits. Our general dentistry team in Hyderabad will recommend the best schedule based on your individual oral health needs."
+    },
+    {
+      question: "What services are included in general dentistry?",
+      answer: "General dentistry includes preventive care like cleanings and exams, restorative treatments such as fillings and crowns, basic extractions, fluoride treatments, oral health education, and early detection of dental problems. At Gnathos Dental, we provide comprehensive general dental care for the whole family."
+    },
+    {
+      question: "Is general dentistry suitable for children?",
+      answer: "Absolutely! General dentistry includes family dentistry services for patients of all ages. We provide gentle, child-friendly dental care including preventive treatments, fluoride applications, dental sealants, and oral health education to help children develop good dental habits from an early age."
+    },
+    {
+      question: "What can I expect during a routine dental check-up?",
+      answer: "A routine dental check-up includes a thorough examination of your teeth, gums, and oral tissues, professional cleaning to remove plaque and tartar, oral cancer screening, X-rays if needed, and discussion of any treatment recommendations. We also provide personalized oral hygiene instructions."
+    },
+    {
+      question: "Do you accept dental insurance for general dentistry services?",
+      answer: "Yes, we accept most major dental insurance plans for general dentistry services. Our team will help verify your benefits and work with your insurance company to maximize your coverage. We also offer flexible payment options for treatments not covered by insurance."
+    },
+    {
+      question: "Can general dentistry help prevent serious dental problems?",
+      answer: "Yes! Preventive general dentistry is the best way to avoid serious dental problems. Regular check-ups, cleanings, and early treatment of minor issues can prevent costly and complex procedures later. Early detection and treatment save both your oral health and your budget."
+    }];
 
   return (
     <div className="min-h-screen bg-white">
@@ -77,19 +77,23 @@ const GeneralDentistryPage = () => {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
-                  Book Free Consultation
-                </Button>
-                <Button size="lg" variant="outline">
-                  Emergency: +91 9955 708 885
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600">
+                    Book Free Consultation
+                  </Button>
+                </Link>
+                <a href="tel:+919955708885">
+                  <Button size="lg" variant="outline">
+                    Emergency: +91 9955 708 885
+                  </Button>
+                </a>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 rounded-2xl flex items-center justify-center">
                 <img src="\GNA Dental\Dental-Care.png"
-                alt="Comprehensive General Dental Care - Family Dentistry"
-                className="w-full h-full object-cover rounded-2xl" />
+                  alt="Comprehensive General Dental Care - Family Dentistry"
+                  className="w-full h-full object-cover rounded-2xl" />
               </div>
             </div>
           </div>
